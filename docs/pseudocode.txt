@@ -1,0 +1,122 @@
+## Add Student
+FUNCTION add_student(roll_no, name, department, level)
+    IF roll_no is blank OR name is blank THEN RAISE ValueError
+    IF level NOT IN {UG, PG} THEN RAISE ValueError
+    student <- NEW UndergraduateStudent OR PostgraduateStudent (by level)
+    IF roll_no EXISTS IN students THEN RAISE DuplicateRecordError
+    students[roll_no] <- student
+    RETURN student
+END FUNCTION
+
+## Search Student
+FUNCTION search_student(roll_no)
+    roll_no <- TRIM(roll_no)
+    IF roll_no IN students THEN
+        RETURN students[roll_no]
+    ELSE
+        RAISE RecordNotFoundError
+    END IF
+END FUNCTION
+
+FUNCTION search_by_name(text)
+    RETURN every student WHERE LOWER(text) IS CONTAINED IN LOWER(student.name)
+END FUNCTION
+
+## Update and Delete Student
+FUNCTION update_student(roll_no, name, department)
+    student <- search_student(roll_no)
+    IF name PROVIDED THEN student.name <- name        // setter rejects blank
+    IF department PROVIDED AND NOT blank THEN student.department <- department
+    RETURN student
+END FUNCTION
+
+FUNCTION delete_student(roll_no)
+    student <- search_student(roll_no)
+    REMOVE student FROM students
+END FUNCTION
+
+## Enter Marks
+FUNCTION enter_marks(roll_no, subject_code, value)
+    student <- search_student(roll_no)
+    subject <- get_subject(subject_code)              // RecordNotFoundError if missing
+    TRY marks <- CONVERT value TO number
+    ON FAILURE RAISE InvalidMarksError
+    IF marks < 0 OR marks > subject.max_marks THEN RAISE InvalidMarksError
+    student.marks[subject.code] <- marks
+END FUNCTION
+
+## Calculate Average and Grade
+FUNCTION calculate_average(roll_no)
+    student <- search_student(roll_no)
+    IF student has no marks THEN RETURN 0
+    total <- 0
+    FOR EACH (code, marks) IN student.marks
+        total <- total + marks / subjects[code].max_marks * 100
+    END FOR
+    RETURN ROUND(total / COUNT(student.marks), 2)
+END FUNCTION
+
+FUNCTION generate_grade(roll_no)
+    student <- search_student(roll_no)
+    IF student has no marks THEN RAISE RecordNotFoundError
+    policy <- student.grading_policy()                // Standard for UG, Strict for PG
+    RETURN policy.grade(calculate_average(roll_no))
+END FUNCTION
+
+FUNCTION StandardGrading.grade(pct)
+    IF pct >= 90 THEN RETURN "O"
+    ELSE IF pct >= 80 THEN RETURN "A+"
+    ELSE IF pct >= 70 THEN RETURN "A"
+    ELSE IF pct >= 60 THEN RETURN "B"
+    ELSE IF pct >= 50 THEN RETURN "C"
+    ELSE IF pct >= 40 THEN RETURN "D"
+    ELSE RETURN "F"
+END FUNCTION
+// StrictGrading: bands A+ 90, A 80, B 70, C 60, D 50, otherwise F (pass mark 50)
+
+## Attendance Tracking
+FUNCTION record_attendance(roll_no, day, status)
+    student <- search_student(roll_no)
+    IF day is not a valid YYYY-MM-DD date THEN RAISE InvalidAttendanceError
+    IF UPPER(status) NOT IN {P, A} THEN RAISE InvalidAttendanceError
+    student.attendance[day] <- NEW AttendanceRecord(day, status)   // same day overwrites
+END FUNCTION
+
+FUNCTION attendance_report(roll_no)
+    student <- search_student(roll_no)
+    IF no records THEN RETURN "No attendance recorded."
+    pct <- present_days / total_days * 100
+    PRINT days recorded, present, absent, pct
+    IF pct < 75 THEN PRINT "WARNING: attendance shortage"
+    PRINT list of absent dates
+END FUNCTION
+
+## File Handling
+FUNCTION save()
+    FOR EACH file IN {students, subjects, marks, attendance}
+        WRITE header + rows to a TEMPORARY file in the data folder
+        REPLACE the real file with the temporary file        // atomic
+    END FOR
+    ON ANY OSError RAISE StorageError
+END FUNCTION
+
+FUNCTION load()
+    FOR EACH file IN {subjects, students, marks, attendance}
+        IF file does not exist THEN treat as empty            // first run
+        IF header does not match THEN RAISE StorageError
+        FOR EACH row: rebuild objects through the normal validated constructors/setters
+    END FOR
+    ON unknown roll no / subject, bad number, bad date, bad encoding RAISE StorageError
+END FUNCTION
+
+## Main Program
+PROGRAM main
+    TRY system <- AcademicSystem(); load()
+    ON StorageError PRINT message AND EXIT
+    LOOP
+        DISPLAY menu; READ choice
+        IF choice = 0 THEN save(); EXIT
+        TRY run the chosen action
+        ON AcademicError OR ValueError PRINT "Error: " + message    // program keeps running
+    END LOOP
+END PROGRAM

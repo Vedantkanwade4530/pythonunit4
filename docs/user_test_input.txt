@@ -1,0 +1,77 @@
+11
+MA101
+Mathematics
+100
+11
+CS101
+Programming
+100
+1
+S101
+Asha Patil
+Computer Science
+UG
+1
+S102
+Ravi Kumar
+Data Science
+PG
+1
+S101
+Duplicate Person
+CS
+UG
+6
+S101
+MA101
+88
+6
+S101
+CS101
+abc
+6
+S101
+CS101
+105
+6
+S101
+CS101
+92
+6
+S102
+MA101
+48
+7
+S101
+7
+S102
+8
+S101
+2026-11-01
+P
+8
+S101
+2026-11-02
+A
+8
+S101
+2026-11-03
+X
+8
+S101
+2026-11-04
+P
+9
+S101
+2
+S999
+3
+S101
+Asha R Patil
+
+10
+S101
+n
+5
+99
+0

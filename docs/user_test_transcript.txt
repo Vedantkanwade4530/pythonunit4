@@ -1,0 +1,271 @@
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Code: Name: Max marks [100]: Added: Subject(MA101, Mathematics, max=100)
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Code: Name: Max marks [100]: Added: Subject(CS101, Programming, max=100)
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Name: Department: Level (UG/PG) [UG]: Added: UG student Asha Patil (S101), Computer Science
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Name: Department: Level (UG/PG) [UG]: Added: PG student Ravi Kumar (S102), Data Science
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Name: Department: Level (UG/PG) [UG]: Error: Roll number S101 already exists
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Subject code: Marks: Marks saved.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Subject code: Marks: Error: Marks must be a number, got 'abc'
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Subject code: Marks: Error: Marks must be between 0 and 100, got 105
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Subject code: Marks: Marks saved.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Subject code: Marks: Marks saved.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Average: 90.00%   Grade: O
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Average: 48.00%   Grade: F
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Date YYYY-MM-DD [2026-11-28]: Status P/A: Attendance recorded.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Date YYYY-MM-DD [2026-11-28]: Status P/A: Attendance recorded.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Date YYYY-MM-DD [2026-11-28]: Status P/A: Error: Status must be 'P' or 'A', got 'X'
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Date YYYY-MM-DD [2026-11-28]: Status P/A: Attendance recorded.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: === Attendance Report ===
+UG student Asha Patil (S101), Computer Science
+Days recorded: 3   Present: 2   Absent: 1
+Attendance: 66.67%
+WARNING: below 75% - attendance shortage
+Absent on: 2026-11-02
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: Error: Student S999 not found
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: New name (blank=keep): New department (blank=keep): Updated: UG student Asha R Patil (S101), Computer Science
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Roll no: === Marks Report ===
+UG student Asha R Patil (S101), Computer Science
+Code    Subject                  Marks   Max       %  Grade
+CS101   Programming                 92   100   92.00  O
+MA101   Mathematics                 88   100   88.00  A+
+Average: 90.00%   Overall grade: O   Result: PASS (policy: Standard, pass mark 40%)
+
+=== Attendance Report ===
+UG student Asha R Patil (S101), Computer Science
+Days recorded: 3   Present: 2   Absent: 1
+Attendance: 66.67%
+WARNING: below 75% - attendance shortage
+Absent on: 2026-11-02
+Export to text file? (y/n): 
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice:   UG student Asha R Patil (S101), Computer Science
+  PG student Ravi Kumar (S102), Data Science
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Invalid choice.
+
+===== Student Academic Management System =====
+ 1. Add student          6. Enter marks
+ 2. Search student       7. Calculate average / grade
+ 3. Update student       8. Record attendance
+ 4. Delete student       9. Attendance report
+ 5. List students       10. Full report (and export)
+11. Add subject         12. List subjects
+ 0. Save & exit
+
+Choice: Saved. Goodbye!
